@@ -1,0 +1,14 @@
+{
+  "name": "easy-mind-liberia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mental health information, self-help, mood tracking and referral app for Liberia",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "create-staff": "node --disable-warning=ExperimentalWarning scripts/create-staff.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+  }
+}
